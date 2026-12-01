@@ -35,7 +35,7 @@
 ### Provoz
 
 - **[DevOps](devops/index.md)** Infrastruktura, automatizace a provozní postupy pro vývojářské prostředí. <span class="docs-count">1 článek</span>
-- **[Virtualizace](virtualization/index.md)** Kontejnery, lokální virtualizace, orchestrace a související správa prostředí. <span class="docs-count">3 články</span>
+- **[Virtualizace](virtualization/index.md)** Kontejnery, lokální virtualizace, orchestrace a související správa prostředí. <span class="docs-count">4 články</span>
 - **[Síť](network/index.md)** Síťové technologie, přístupy, certifikáty a bezpečné propojení prostředí. <span class="docs-count">9 článků</span>
 - **[Operační systémy](operating-system/index.md)** Praktické poznámky k operačním systémům a jejich příkazovým nástrojům. <span class="docs-count">10 článků</span>
 

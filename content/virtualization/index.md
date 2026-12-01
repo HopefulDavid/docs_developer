@@ -14,4 +14,10 @@ Kontejnery, lokální virtualizace, orchestrace a související správa prostře
 | [Docker](docker/index.md) | Spouštění kontejnerů, Compose a zálohování obrazů i aplikačních dat. |
 | [Kubernetes](kubernetes.md) | První lokální cluster, vztah Deployment–Pod–Service a diagnostika nasazení. |
 
+### Docker
+
+| Stránka | Popis |
+| --- | --- |
+| [Vzdálená správa přes proxy](docker/remote-access.md) | Bezpečná správa Dockeru na serveru nebo NAS z jiného počítače přes filtrační proxy s mTLS, bez SSH a bez možnosti mazat data. |
+
 <!-- /přehled -->

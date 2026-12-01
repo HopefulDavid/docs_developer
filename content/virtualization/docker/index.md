@@ -38,6 +38,8 @@ docker context ls
 
 Aktivní kontext určuje, který engine příkazy ovládají, včetně případného vzdáleného serveru.
 
+Bezpečné připojení ke vzdálenému serveru bez možnosti mazat data popisuje [vzdálená správa přes filtrační proxy](remote-access.md).
+
 Jednořádkové příkazy níže fungují v PowerShellu i Bashi.
 
 První stažení image vyžaduje síť.
