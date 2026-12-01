@@ -6,5 +6,8 @@
       href: wsl.md
     - name: Docker
       href: docker/index.md
+      items:
+        - name: Vzdálená správa přes proxy
+          href: docker/remote-access.md
     - name: Kubernetes
       href: kubernetes.md
